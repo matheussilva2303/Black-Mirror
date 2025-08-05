@@ -1,0 +1,36 @@
+
+body {
+    background-color: #000;   
+    color: #fff;              
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+.titulo {
+    background-color: #2b2929; 
+    padding: 15px 20px;
+    display: flex;
+    gap: 20px;
+    
+}
+.titulo a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    gap: 20px;
+   
+}
+.inicio {
+    padding: 30px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+img {
+    height: auto;
+    margin-top: 20px;
+    border-radius: 5px;
+    max-width: 100%;
+}
